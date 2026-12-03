@@ -167,7 +167,7 @@ const blogPosts = [
         title: "今年の最後に福袋をご用意いたしました！",
         date: "12/5",
         year: "2026",
-        category: "活動報告",
+        category: "今月のビタミン♡",
         image: "images/2026福袋案内.png",
         imageAlt: "ワークショップイメージ",
         content: [
