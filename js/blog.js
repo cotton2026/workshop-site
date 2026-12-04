@@ -66,7 +66,7 @@ function createArticleElement(post) {
     const contentDiv = document.createElement('div');
     post.content.forEach(paragraph => {
         const p = document.createElement('p');
-        p.textContent = paragraph;
+        p.innerHTML = paragraph;
         contentDiv.appendChild(p);
     });
     
