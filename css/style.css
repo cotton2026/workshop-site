@@ -749,3 +749,14 @@ footer p {
         margin-bottom: 30px;
     }
 }
+.fukubukuro-banner {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 10px;
+}
+.fukubukuro-banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
